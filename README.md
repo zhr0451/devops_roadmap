@@ -17,6 +17,7 @@
 | 0 | Git и GitHub flow | Ветки, PR, ревью, конфликты прямо в этом репозитории | ⏳ в работе |
 | 1 | [Linux](stages/01-linux/README.md): файловая система, права, процессы, systemd, пакеты, траблшутинг | VM, пользователи, свой systemd-сервис, поиск причины «сервис не стартует» | ⬜ полностью, см. фокус |
 | 2 | [Сети](stages/02-networks/README.md): TCP/IP, DNS, HTTP(S), TLS, NAT, SSH, firewall | Диагностика: `dig`, `ss`, `curl`, `tcpdump` | ⬜ полностью, см. фокус |
+| 2а | [Сертификация Eltex ECNT R&S](stages/02-networks/eltex-ecnt/README.md) (параллельно с этапом 2): VLAN, подсети, VLSM, маршрутизация, NAT, DHCP и DNS на ESR | Стенд Eltex или Containerlab, пробные задания, экзамен ECNT (2 часа, теория и практика) | ⬜ |
 | 3 | [Bash-скриптинг](stages/03-bash/README.md) | Скрипт бэкапа/мониторинга с `shellcheck` в CI | ⬜ полностью, см. фокус |
 | 4 | Виртуализация и домашняя лаборатория: KVM/libvirt, Vagrant | Стенд из нескольких VM на ПК с 32 ГБ, который поднимается одной командой | ⬜ |
 | 5 | Веб-серверы: Nginx, reverse proxy, балансировка, TLS | Nginx перед приложением, балансировка на две VM | ⬜ |

@@ -11,3 +11,5 @@
 - [ ] Какой процесс слушает порт: `ss`, `lsof`
 
 Файлы этапа: `theory.md`, `questions.md`, `tasks/`, `retro.md`.
+
+Параллельно с этапом идёт подготовка к сертификации Eltex ECNT R&S: [stages/02-networks/eltex-ecnt/README.md](eltex-ecnt/README.md).
